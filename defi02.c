@@ -2,16 +2,14 @@
 
 int main()
 {
-  int i;
+    int i;
 
-  for (i = 0; i <= 100; i +=2)
+    for(i = 2; i <= 100; i +=2)
     {
-      printf("%d ", i);
+        printf("%d", i);
+        printf(" ");
     }
-
-  {
     printf("\n");
-  }
 
-  return (0);
+    return(0);
 }
